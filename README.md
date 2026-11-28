@@ -38,11 +38,13 @@ Each takes a structured record and returns a ready-to-embed `Tree` (wrapped in a
 Render the `map` signature as a siglet and embed it in a HATS scene:
 
 ```purescript
+import Prelude
+
+import Data.Maybe (Maybe(..))
 import Sigil.Parse (parseToRenderType, elideAST)
 import Sigil.Hats (renderSigletSvg)
-import Hylograph.HATS (elem)
+import Hylograph.HATS (Tree, ElementType(..), elem)
 import Hylograph.HATS.Friendly as F
-import Hylograph.Internal.Selection.Types (ElementType(..))
 
 mapSiglet :: Maybe Tree
 mapSiglet = do
@@ -69,10 +71,6 @@ Live interactive demo can be seen as part of the [suite of Hylograph library dem
 
 https://github.com/user-attachments/assets/FunctorMonad.mov
 
-To run locally:
-
-```bash
-cd demo
-spago bundle
-open public/index.html
-```
+The demo's source is in the `sigil-hats/` package of
+[purescript-hylograph-demos](https://github.com/afcondon/purescript-hylograph-demos);
+this repository no longer carries one.
