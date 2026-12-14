@@ -12,7 +12,7 @@ package:
   name: sigil-hats
   description: Bridge from Sigil layout trees to HATS Tree for declarative composition
   publish:
-    version: 0.3.1
+    version: 0.3.2
     license: MIT
     location:
       githubOwner: afcondon
