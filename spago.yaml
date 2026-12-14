@@ -3,7 +3,10 @@ workspace:
     registry: 80.8.0
   extraPackages:
     # Published after package set 80.8.0 was cut.
-    hylograph-selection: "0.7.0"
+    hylograph-selection: "0.8.0"
+    sigil: "0.4.0"
+    hylograph-graph: "0.3.2"
+    hylograph-transitions: "0.1.1"
 
 package:
   name: sigil-hats
@@ -15,7 +18,7 @@ package:
       githubOwner: afcondon
       githubRepo: purescript-sigil-hats
   dependencies:
-    - hylograph-selection: ">=0.5.0 <0.8.0"
+    - hylograph-selection: ">=0.5.0 <0.9.0"
     - maybe: ">=6.0.0 <7.0.0"
     - prelude: ">=6.0.2 <7.0.0"
-    - sigil: ">=0.3.0 <0.4.0"
+    - sigil: ">=0.3.0 <0.5.0"
